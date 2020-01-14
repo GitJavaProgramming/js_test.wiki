@@ -1,1 +1,5 @@
-Welcome to the js_test wiki!
+[面向对象的JavaScript程序设计](https://github.com/GitJavaProgramming/js_test/wiki/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1JavaScript%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1)  
+* [ECMAScript Function内置对象](https://github.com/GitJavaProgramming/js_test/wiki/ECMAScript%E5%86%85%E7%BD%AE%E5%AF%B9%E8%B1%A1-Function)  
+* [原型继承 原型链 闭包](https://github.com/GitJavaProgramming/js_test/wiki/%E5%8E%9F%E5%9E%8B%E7%BB%A7%E6%89%BF--%E5%8E%9F%E5%9E%8B%E9%93%BE--%E9%97%AD%E5%8C%85)  
+* [JavaScript DOM  事件](https://github.com/GitJavaProgramming/js_test/wiki/JavaScript-DOM%E3%80%81%E4%BA%8B%E4%BB%B6%E6%9C%BA%E5%88%B6)  
+* [Ajax](https://github.com/GitJavaProgramming/js_test/wiki/Ajax(Asynchronous-Javascript-And-XML))  
